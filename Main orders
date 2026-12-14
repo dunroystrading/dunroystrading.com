@@ -276,7 +276,7 @@
     <script>
         // *** IMPORTANT: YOU MUST UPDATE THESE VARIABLES BEFORE USING THE SITE ***
         // 1. Your WhatsApp phone number in international format without the '+'
-        const whatsappPhoneNumber = '97431309960';
+        const whatsappPhoneNumber = '97433680020';
         
         // 2. The currency rates and fees
         const currencies = {
